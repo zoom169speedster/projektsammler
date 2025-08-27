@@ -1,0 +1,36 @@
+# =========================
+# Node.js / Vite / React Projects
+# =========================
+
+# dependencies
+**/node_modules/
+
+# production build
+**/dist/
+
+# local environment files
+**/.env
+**/.env.local
+**/.env.*.local
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor settings and system files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# Optional: lock files (keep if you want consistent installs)
+# **/package-lock.json
+# **/yarn.lock
+# **/pnpm-lock.yaml
